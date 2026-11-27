@@ -1,6 +1,6 @@
 # Automação de Relatório de Inadimplência 
 
-Script em Python desenvolvido para automatizar o monitoramento diário de títulos vencidos extraídos do banco de dados SQL Server do ERP Rodopar, consolidando os indicadores por cliente e enviando um relatório executivo com planilha detalhada por e-mail para a gestão.
+Script em Python desenvolvido para automatizar o monitoramento diário de títulos vencidos extraídos do banco de dados, consolidando os indicadores por cliente e enviando um relatório executivo com planilha detalhada por e-mail para a gestão.
 
 ## Funcionalidades
 
