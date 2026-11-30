@@ -24,7 +24,7 @@ EMAIL_GESTOR = os.getenv("EMAIL_GESTOR")
 
 def buscar_inadimplentes():
   params = urllib.parse.quote_plus(
-      "DRIVER={SQL SERVER};"
+      "DRIVER={ODBC Driver 18 for SQL Server};"
       f"SERVER={DB_SERVER};"
       f"DATABASE={DB_DATABASE};"
       f"UID={DB_USERNAME};"
